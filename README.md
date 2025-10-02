@@ -1,1 +1,0 @@
-# muhammetvural-privacy-turkish
